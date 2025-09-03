@@ -2,5 +2,6 @@ using Systems;
 
 static void Main(string[] args)
 {
-    System.Console.WriteLine("Hello C#");
+    string text = "Hello C#";
+    System.Console.WriteLine(text);
 }
